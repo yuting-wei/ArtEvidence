@@ -1,3 +1,5 @@
-## ArtEvidence System Demo
+# ArtEvidence Demo
 
-This repository hosts the ArtEvidence demonstration video, which shows how to build and explore knowledge graphs for Chinese paintings and trace answers to museum catalog entries.
+[▶ Watch the demo on Google Drive](https://drive.google.com/file/d/1xlEivmCDdsKPjfPYtcetrJ0XaN79RIlI/view?usp=sharing)
+
+The video shows how to build and explore a knowledge graph for a Chinese painting, ask questions about the artwork, and trace each answer to the museum catalog passage that supports it.
